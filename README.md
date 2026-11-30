@@ -33,21 +33,9 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 9\. Select the ISO standard and arrange the required views in the drawing sheet.
 
 10\. Save the completed design and drawing file.
+<img width="1332" height="807" alt="WhatsApp Image 2026-11-30 at 3 25 05 PM" src="https://github.com/user-attachments/assets/923e2a2c-1863-4855-896b-ab32b1f1ddff" />
+<img width="1337" height="872" alt="WhatsApp Image 2026-11-30 at 3 25 02 PM" src="https://github.com/user-attachments/assets/4d59a151-a7f6-45b4-8c4c-539746e46b8d" />
 
-
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
 
 
 ## SKETCHS
